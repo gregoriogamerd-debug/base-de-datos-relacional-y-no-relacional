@@ -1,0 +1,61 @@
+{
+  "usuarios": [
+    {
+      "_id": "user1",
+      "nombre": "Carlos Mendoza",
+      "email": "carlos.mendoza@email.com",
+      "ubicacion_actual": {
+        "type": "Point",
+        "coordinates": [-74.0817, 4.6097]
+      },
+      "historial_busquedas": [
+        { "termino": "librerias", "fecha": "2026-04-25T10:30:00Z" },
+        { "termino": "libros", "fecha": "2026-04-26T15:45:00Z" }
+      ]
+    }
+  ],
+
+  "lugares": [
+    {
+      "_id": "place1",
+      "nombre": "Librería Nacional",
+      "categoria": "libreria",
+      "ubicacion": {
+        "type": "Point",
+        "coordinates": [-74.0800, 4.6100]
+      },
+      "direccion": "Calle 19 # 6-32",
+      "rating": 4.7,
+      "servicios": ["wifi", "cafeteria", "zona infantil"]
+    }
+  ],
+
+  "rutas": [
+    {
+      "_id": "route1",
+      "usuario_id": "user1",
+      "origen_id": null,
+      "destino_id": "place1",
+      "origen_coordenadas": [-74.0817, 4.6097],
+      "destino_coordenadas": [-74.0800, 4.6100],
+      "distancia_km": 0.6,
+      "tiempo_estimado_min": 3,
+      "pasos": [
+        "Caminar 100m al este por Calle 19",
+        "Llegar a Librería Nacional"
+      ],
+      "fecha_creacion": "2026-04-26T11:00:00Z"
+    }
+  ],
+
+  "reseñas": [
+    {
+      "_id": "review1",
+      "usuario_id": "user1",
+      "lugar_id": "place1",
+      "comentario": "Excelente variedad de libros, el cafe es muy bueno",
+      "calificacion": 5,
+      "fecha": "2026-04-26T12:00:00Z"
+    }
+  ]
+}
